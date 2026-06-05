@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "262381382408",
+    "project_id": "stumptrac",
+    "storage_bucket": "stumptrac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:262381382408:android:f81d3fc399cbeb789c1abd",
+        "android_client_info": {
+          "package_name": "com.stumptrac.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlnl6rtaQ-J6pKobL7g9xdKYQSrIiFxaI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
